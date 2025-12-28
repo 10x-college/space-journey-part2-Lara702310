@@ -195,7 +195,7 @@ button:hover {
     padding: 30px;
     /* border: 2px solid var(--neon-cyan); */
     /* box-shadow: 0 0 50px rgba(0, 243, 255, 0.3); */
-    max-width: 1200px;
+    max-width: 1000px;
     width: 100%;
     backdrop-filter: blur(4px);
     /* 3D Hologram Tilt */
@@ -259,7 +259,7 @@ td {
     /* Background Image: The Kiosk */
     background: url('./assets/kiosk_machine.jpeg') no-repeat center center/cover;
     padding: 100px 20px;
-    min-height: 90vh;
+    min-height: 110vh;
     display: flex;
     justify-content: center;
     align-items: center;
